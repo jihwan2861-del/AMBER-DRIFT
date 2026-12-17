@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://free_flight.tscn" id="1"]
+
+[node name="IntroFreeFlight" instance=ExtResource("1")]
+intro_free_flight = true

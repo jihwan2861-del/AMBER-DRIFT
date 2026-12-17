@@ -1,0 +1,27 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://title.gd" id="1"]
+[ext_resource type="Shader" path="res://title_backdrop.gdshader" id="2"]
+[ext_resource type="Texture2D" path="res://art/title/atlas.png" id="3"]
+
+[sub_resource type="ShaderMaterial" id="Backdrop"]
+resource_local_to_scene = true
+shader = ExtResource("2")
+shader_parameter/atlas = ExtResource("3")
+
+[node name="Title" type="Control"]
+texture_filter = 2
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1")
+
+[node name="Backdrop" type="ColorRect" parent="."]
+show_behind_parent = true
+material = SubResource("Backdrop")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2

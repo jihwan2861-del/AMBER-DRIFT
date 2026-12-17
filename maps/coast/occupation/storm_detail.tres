@@ -1,0 +1,15 @@
+[gd_resource type="NoiseTexture3D" load_steps=2 format=3]
+
+[sub_resource type="FastNoiseLite" id="HighCirrus"]
+seed = 37295
+noise_type = 0
+frequency = 0.046
+fractal_octaves = 5
+fractal_gain = 0.53
+
+[resource]
+width = 96
+height = 96
+depth = 96
+seamless = true
+noise = SubResource("HighCirrus")

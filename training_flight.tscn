@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://flight.tscn" id="1"]
+[ext_resource type="Script" path="res://training_range.gd" id="2"]
+[ext_resource type="Script" path="res://training_target.gd" id="3"]
+
+[node name="TrainingFlight" instance=ExtResource("1")]
+training = true
+
+[node name="World" parent="View" index="0"]
+script = ExtResource("2")
+forest_density = 28
+
+[node name="Aircraft" parent="View" index="1"]
+position = Vector3(0, 104, 180)
+
+[node name="Drones" parent="View" index="4"]
+script = ExtResource("3")
+count = 1

@@ -1,0 +1,31 @@
+[gd_resource type="ShaderMaterial" load_steps=6 format=3]
+
+[ext_resource type="Shader" path="res://cloud_sea.gdshader" id="1"]
+
+[sub_resource type="FastNoiseLite" id="Banks"]
+seed = 2207
+frequency = 0.012
+fractal_octaves = 3
+
+[sub_resource type="NoiseTexture2D" id="BankField"]
+noise = SubResource("Banks")
+seamless = true
+
+[sub_resource type="FastNoiseLite" id="Lobes"]
+seed = 734
+noise_type = 2
+frequency = 0.079
+cellular_return_type = 1
+fractal_type = 0
+
+[sub_resource type="NoiseTexture3D" id="Volume"]
+width = 64
+height = 64
+depth = 64
+seamless = true
+noise = SubResource("Lobes")
+
+[resource]
+shader = ExtResource("1")
+shader_parameter/banks = SubResource("BankField")
+shader_parameter/billows = SubResource("Volume")
