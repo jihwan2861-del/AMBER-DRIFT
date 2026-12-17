@@ -4,7 +4,7 @@
 
 [GitHub 프로젝트 소스](https://github.com/jihwan2861-del/AMBER-DRIFT) · Godot 4.7.2 · Windows 64비트
 
-이 저장소는 프로젝트 소스입니다. GitHub에서 받은 ZIP은 압축을 풀고 Godot에서 `project.godot`을 열어 실행합니다. 별도 제출하는 Windows 실행용 ZIP의 사용법은 아래와 같습니다.
+이 저장소는 프로젝트 소스입니다. GitHub에서 받은 ZIP은 압축을 풀고 Godot에서 `project.godot`을 열어 실행합니다. Windows 실행용 ZIP은 [AmberDrift-Windows.zip 내려받기](https://github.com/jihwan2861-del/AMBER-DRIFT/raw/main/AmberDrift-Windows.zip)에서 받습니다. 사용법은 아래와 같습니다.
 
 ## 처음 플레이할 때
 
